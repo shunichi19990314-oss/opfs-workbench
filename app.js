@@ -5,8 +5,8 @@
 import {
   buildTree, searchFiles, createZip, parseZip, formatBytes,
   isTextFile, extname, basename, dirname, joinPath, normalizePath,
-} from "./fs-core.js";
-import { createFs, SEED_FILES } from "./opfs.js";
+} from "./fs-core.js?v=2";
+import { createFs, SEED_FILES } from "./opfs.js?v=2";
 
 const I18N = {
   en: {
