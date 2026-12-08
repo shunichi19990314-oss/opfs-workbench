@@ -30,7 +30,9 @@ class OpfsBackend {
   async listAll() {
     const out = [];
     const walk = async (dir, prefix) => {
-      for await (const [name, handle] of dir.values()) {
+      // entries() yields [name, handle] pairs. (values() yields bare
+      // handles only — destructuring those throws "not iterable".)
+      for await (const [name, handle] of dir.entries()) {
         const path = prefix ? `${prefix}/${name}` : name;
         if (handle.kind === "file") out.push({ path, kind: "file" });
         else {
