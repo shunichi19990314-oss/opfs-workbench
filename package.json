@@ -1,0 +1,1 @@
+{"description":"A local-first file workbench that lives entirely in the browser's Origin Private File System (OPFS): file manager, multi-tab code editor, full-text search and ZIP export. No server, no upload, real persistence.","license":"MIT","name":"opfs-workbench","private":true,"scripts":{"test":"node --test tests/*.test.js"},"type":"module","version":"1.0.0"}
